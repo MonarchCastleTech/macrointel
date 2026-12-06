@@ -1,19 +1,19 @@
 /**
  * MacroIntel verified dataset release
- * Built: 2026-11-08T10:23:09.252Z
+ * Built: 2026-12-06T11:57:22.404Z
  * Sources: World Bank Indicators API + UN Comtrade public preview
  */
 
 window.countryMacroData = {
   "meta": {
-    "generatedAt": "2026-11-08T10:23:09.252Z",
+    "generatedAt": "2026-12-06T11:57:22.404Z",
     "sources": {
       "gdp": "World Bank Indicators API · NY.GDP.MKTP.CD",
       "tradeTotals": "World Bank Indicators API · NE.EXP.GNFS.CD / NE.IMP.GNFS.CD",
       "bilateralLinks": "UN Comtrade public preview · HS TOTAL annual exports",
       "sectors": "UN Comtrade public preview · selected HS chapter annual exports"
     },
-    "snapshotDate": "2026-11-08",
+    "snapshotDate": "2026-12-06",
     "linkYears": [
       2025,
       2024
@@ -24,36 +24,36 @@ window.countryMacroData = {
     ],
     "coverage": {
       "countries": 102,
-      "bilateralLinks": 4181,
-      "latestBilateralLinks": 2307,
+      "bilateralLinks": 4211,
+      "latestBilateralLinks": 2337,
       "latestConnectedEconomies": 101,
       "note": "Coverage varies with source reporting calendars; every family shows its observed period and retrieval date."
     },
     "families": {
       "gdp": {
-        "retrievedAt": "2026-11-08T10:23:06.180Z",
+        "retrievedAt": "2026-12-06T11:54:24.046Z",
         "observedYears": "2024–2025",
         "countries": 101
       },
       "tradeTotals": {
-        "retrievedAt": "2026-11-08T10:23:06.180Z",
+        "retrievedAt": "2026-12-06T11:54:24.046Z",
         "observedYears": "2022–2025 exports · 2022–2025 imports",
         "countries": 97
       },
       "bilateralLinks": {
-        "retrievedAt": "2026-10-28T08:27:03.745Z",
+        "retrievedAt": "2026-11-29T11:56:45.171Z",
         "observedYears": "2025",
-        "reporters": 79,
-        "links": 2307,
+        "reporters": 81,
+        "links": 2337,
         "connectedEconomies": 101
       },
       "sectors": {
-        "retrievedAt": "2026-10-28T08:27:03.745Z",
+        "retrievedAt": "2026-11-29T11:56:45.171Z",
         "observedYears": "2025",
-        "reporters": 80
+        "reporters": 82
       }
     },
-    "contentHash": "16055d61aae9c51ece470bea0a6fd6b471f0d5fc22d0b18d009cbb762e27b57a"
+    "contentHash": "f9fe163e395e31ccc1e852391e907a3c9731c7f357f244670b465efc59bb170b"
   },
   "nodes": [
     {
@@ -1990,7 +1990,7 @@ window.countryMacroData = {
     {
       "s": "AT",
       "t": "DE",
-      "tradeUsd": 63236548984,
+      "tradeUsd": 63250551457,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -2484,6 +2484,14 @@ window.countryMacroData = {
       "weight": 1
     },
     {
+      "s": "PE",
+      "t": "CN",
+      "tradeUsd": 32627666948,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
       "s": "DE",
       "t": "SE",
       "tradeUsd": 32524188376,
@@ -2894,7 +2902,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "DE",
-      "tradeUsd": 22167230053,
+      "tradeUsd": 22169893828,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -3358,7 +3366,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "GB",
-      "tradeUsd": 16772904663,
+      "tradeUsd": 16771155495,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -3398,7 +3406,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "US",
-      "tradeUsd": 16328202532,
+      "tradeUsd": 16328448150,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -3606,7 +3614,7 @@ window.countryMacroData = {
     {
       "s": "AT",
       "t": "US",
-      "tradeUsd": 14326900746,
+      "tradeUsd": 14321866023,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -3614,7 +3622,7 @@ window.countryMacroData = {
     {
       "s": "AT",
       "t": "IT",
-      "tradeUsd": 14201127961,
+      "tradeUsd": 14202586416,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -3782,7 +3790,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "IT",
-      "tradeUsd": 13231836497,
+      "tradeUsd": 13218749382,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -3932,17 +3940,17 @@ window.countryMacroData = {
       "weight": 1
     },
     {
-      "s": "TR",
-      "t": "IQ",
-      "tradeUsd": 12379754285,
+      "s": "DE",
+      "t": "NO",
+      "tradeUsd": 12376904290,
       "year": 2025,
       "direction": "export",
       "weight": 1
     },
     {
-      "s": "DE",
-      "t": "NO",
-      "tradeUsd": 12376904290,
+      "s": "TR",
+      "t": "IQ",
+      "tradeUsd": 12373963055,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -4102,7 +4110,7 @@ window.countryMacroData = {
     {
       "s": "AT",
       "t": "CH",
-      "tradeUsd": 11592935753,
+      "tradeUsd": 11603557635,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -4222,7 +4230,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "FR",
-      "tradeUsd": 11196412254,
+      "tradeUsd": 11194047351,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -4295,6 +4303,14 @@ window.countryMacroData = {
       "s": "SE",
       "t": "GB",
       "tradeUsd": 10845156314,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
+      "s": "CR",
+      "t": "US",
+      "tradeUsd": 10829059418,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -4428,17 +4444,17 @@ window.countryMacroData = {
       "weight": 1
     },
     {
-      "s": "TR",
-      "t": "ES",
-      "tradeUsd": 10422060745,
+      "s": "JP",
+      "t": "PH",
+      "tradeUsd": 10410835653,
       "year": 2025,
       "direction": "export",
       "weight": 1
     },
     {
-      "s": "JP",
-      "t": "PH",
-      "tradeUsd": 10410835653,
+      "s": "TR",
+      "t": "ES",
+      "tradeUsd": 10407854167,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -4463,6 +4479,14 @@ window.countryMacroData = {
       "s": "US",
       "t": "CR",
       "tradeUsd": 10232813318,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
+      "s": "PE",
+      "t": "US",
+      "tradeUsd": 10230529014,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -4790,7 +4814,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "AE",
-      "tradeUsd": 9281488194,
+      "tradeUsd": 9280344640,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -4958,7 +4982,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "RO",
-      "tradeUsd": 8567536255,
+      "tradeUsd": 8544656810,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -5116,17 +5140,17 @@ window.countryMacroData = {
       "weight": 1
     },
     {
-      "s": "DK",
-      "t": "US",
-      "tradeUsd": 8159723811,
+      "s": "TR",
+      "t": "NL",
+      "tradeUsd": 8164552477,
       "year": 2025,
       "direction": "export",
       "weight": 1
     },
     {
-      "s": "TR",
-      "t": "NL",
-      "tradeUsd": 8148752080,
+      "s": "DK",
+      "t": "US",
+      "tradeUsd": 8159723811,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -5150,7 +5174,7 @@ window.countryMacroData = {
     {
       "s": "AT",
       "t": "PL",
-      "tradeUsd": 8088659746,
+      "tradeUsd": 8094741354,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -5158,7 +5182,7 @@ window.countryMacroData = {
     {
       "s": "AT",
       "t": "CZ",
-      "tradeUsd": 8080605351,
+      "tradeUsd": 8086594207,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -5254,7 +5278,7 @@ window.countryMacroData = {
     {
       "s": "AT",
       "t": "HU",
-      "tradeUsd": 7818859449,
+      "tradeUsd": 7814463715,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -5390,7 +5414,7 @@ window.countryMacroData = {
     {
       "s": "AT",
       "t": "FR",
-      "tradeUsd": 7504045489,
+      "tradeUsd": 7512949927,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -5822,7 +5846,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "RU",
-      "tradeUsd": 6725001206,
+      "tradeUsd": 6724457822,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -5924,6 +5948,14 @@ window.countryMacroData = {
       "weight": 1
     },
     {
+      "s": "PE",
+      "t": "IN",
+      "tradeUsd": 6527438166,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
       "s": "DK",
       "t": "PL",
       "tradeUsd": 6524144961,
@@ -5950,7 +5982,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "PL",
-      "tradeUsd": 6481868070,
+      "tradeUsd": 6480269539,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -6262,7 +6294,7 @@ window.countryMacroData = {
     {
       "s": "AT",
       "t": "GB",
-      "tradeUsd": 5917590505,
+      "tradeUsd": 5917271480,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -6438,7 +6470,7 @@ window.countryMacroData = {
     {
       "s": "AT",
       "t": "CN",
-      "tradeUsd": 5681323777,
+      "tradeUsd": 5673617058,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -6510,7 +6542,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "BG",
-      "tradeUsd": 5575888615,
+      "tradeUsd": 5574597650,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -6646,7 +6678,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "GR",
-      "tradeUsd": 5360693342,
+      "tradeUsd": 5360275712,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -6838,7 +6870,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "BE",
-      "tradeUsd": 5026869523,
+      "tradeUsd": 5024419547,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -6855,6 +6887,14 @@ window.countryMacroData = {
       "s": "FR",
       "t": "SA",
       "tradeUsd": 5019390927,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
+      "s": "PE",
+      "t": "CA",
+      "tradeUsd": 5015615308,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -7126,7 +7166,7 @@ window.countryMacroData = {
     {
       "s": "AT",
       "t": "SI",
-      "tradeUsd": 4607570715,
+      "tradeUsd": 4615488164,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -7414,15 +7454,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "MA",
-      "tradeUsd": 4333259012,
-      "year": 2025,
-      "direction": "export",
-      "weight": 1
-    },
-    {
-      "s": "AT",
-      "t": "SK",
-      "tradeUsd": 4331575125,
+      "tradeUsd": 4332745077,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -7439,6 +7471,14 @@ window.countryMacroData = {
       "s": "CN",
       "t": "LA",
       "tradeUsd": 4322990121,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
+      "s": "AT",
+      "t": "SK",
+      "tradeUsd": 4322715506,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -7508,6 +7548,14 @@ window.countryMacroData = {
       "weight": 1
     },
     {
+      "s": "AT",
+      "t": "NL",
+      "tradeUsd": 4212934643,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
       "s": "LU",
       "t": "DE",
       "tradeUsd": 4211951034,
@@ -7524,9 +7572,9 @@ window.countryMacroData = {
       "weight": 1
     },
     {
-      "s": "AT",
-      "t": "NL",
-      "tradeUsd": 4198342449,
+      "s": "IT",
+      "t": "RU",
+      "tradeUsd": 4191484126,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -7534,15 +7582,7 @@ window.countryMacroData = {
     {
       "s": "AT",
       "t": "RO",
-      "tradeUsd": 4194189414,
-      "year": 2025,
-      "direction": "export",
-      "weight": 1
-    },
-    {
-      "s": "IT",
-      "t": "RU",
-      "tradeUsd": 4191484126,
+      "tradeUsd": 4186935953,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -7670,7 +7710,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "EG",
-      "tradeUsd": 4078965316,
+      "tradeUsd": 4078028167,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -7804,14 +7844,6 @@ window.countryMacroData = {
       "weight": 1
     },
     {
-      "s": "TR",
-      "t": "UA",
-      "tradeUsd": 3973041140,
-      "year": 2025,
-      "direction": "export",
-      "weight": 1
-    },
-    {
       "s": "BE",
       "t": "IN",
       "tradeUsd": 3972877497,
@@ -7823,6 +7855,14 @@ window.countryMacroData = {
       "s": "IN",
       "t": "EG",
       "tradeUsd": 3970062406,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
+      "s": "TR",
+      "t": "UA",
+      "tradeUsd": 3968260479,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -7934,7 +7974,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "SA",
-      "tradeUsd": 3809032784,
+      "tradeUsd": 3807414328,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -8078,7 +8118,7 @@ window.countryMacroData = {
     {
       "s": "AT",
       "t": "ES",
-      "tradeUsd": 3655062628,
+      "tradeUsd": 3652280576,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -8140,17 +8180,17 @@ window.countryMacroData = {
       "weight": 1
     },
     {
-      "s": "AT",
-      "t": "BE",
-      "tradeUsd": 3599486069,
+      "s": "PH",
+      "t": "NL",
+      "tradeUsd": 3597247606,
       "year": 2025,
       "direction": "export",
       "weight": 1
     },
     {
-      "s": "PH",
-      "t": "NL",
-      "tradeUsd": 3597247606,
+      "s": "AT",
+      "t": "BE",
+      "tradeUsd": 3590682174,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -8566,7 +8606,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "CN",
-      "tradeUsd": 3278239927,
+      "tradeUsd": 3276297800,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -8662,7 +8702,15 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "SI",
-      "tradeUsd": 3213961826,
+      "tradeUsd": 3213872208,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
+      "s": "PE",
+      "t": "JP",
+      "tradeUsd": 3210203300,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -8686,7 +8734,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "KZ",
-      "tradeUsd": 3190796307,
+      "tradeUsd": 3189253685,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -8750,7 +8798,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "LY",
-      "tradeUsd": 3155065456,
+      "tradeUsd": 3155959317,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -8862,7 +8910,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "IR",
-      "tradeUsd": 3058060705,
+      "tradeUsd": 3057345599,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -8934,7 +8982,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "RS",
-      "tradeUsd": 2989370568,
+      "tradeUsd": 2989171485,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -9068,6 +9116,14 @@ window.countryMacroData = {
       "weight": 1
     },
     {
+      "s": "PE",
+      "t": "AE",
+      "tradeUsd": 2885472729,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
       "s": "PL",
       "t": "LV",
       "tradeUsd": 2885132304,
@@ -9151,6 +9207,14 @@ window.countryMacroData = {
       "s": "ID",
       "t": "IT",
       "tradeUsd": 2831673565,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
+      "s": "PE",
+      "t": "ES",
+      "tradeUsd": 2817712262,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -9279,6 +9343,14 @@ window.countryMacroData = {
       "s": "ES",
       "t": "DK",
       "tradeUsd": 2723138987,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
+      "s": "PE",
+      "t": "NL",
+      "tradeUsd": 2718444059,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -9454,7 +9526,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "CY",
-      "tradeUsd": 2631650188,
+      "tradeUsd": 2632179422,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -9487,6 +9559,14 @@ window.countryMacroData = {
       "s": "FI",
       "t": "FR",
       "tradeUsd": 2607435764,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
+      "s": "PE",
+      "t": "CH",
+      "tradeUsd": 2603889821,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -9758,7 +9838,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "DZ",
-      "tradeUsd": 2463542522,
+      "tradeUsd": 2462094456,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -9878,7 +9958,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "CZ",
-      "tradeUsd": 2407883536,
+      "tradeUsd": 2407701859,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -9908,17 +9988,17 @@ window.countryMacroData = {
       "weight": 1
     },
     {
-      "s": "RO",
-      "t": "US",
-      "tradeUsd": 2384495171,
+      "s": "AT",
+      "t": "HR",
+      "tradeUsd": 2384538498,
       "year": 2025,
       "direction": "export",
       "weight": 1
     },
     {
-      "s": "AT",
-      "t": "HR",
-      "tradeUsd": 2383828458,
+      "s": "RO",
+      "t": "US",
+      "tradeUsd": 2384495171,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -10164,6 +10244,14 @@ window.countryMacroData = {
       "weight": 1
     },
     {
+      "s": "PE",
+      "t": "CL",
+      "tradeUsd": 2295292956,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
       "s": "HK",
       "t": "PL",
       "tradeUsd": 2292788269,
@@ -10294,7 +10382,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "CH",
-      "tradeUsd": 2240617526,
+      "tradeUsd": 2240272377,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -10311,6 +10399,14 @@ window.countryMacroData = {
       "s": "GR",
       "t": "GB",
       "tradeUsd": 2225614921,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
+      "s": "CR",
+      "t": "NL",
+      "tradeUsd": 2212231514,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -10468,6 +10564,14 @@ window.countryMacroData = {
       "weight": 1
     },
     {
+      "s": "PE",
+      "t": "KR",
+      "tradeUsd": 2170372914,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
       "s": "MA",
       "t": "TR",
       "tradeUsd": 2162162179,
@@ -10590,7 +10694,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "AT",
-      "tradeUsd": 2092025369,
+      "tradeUsd": 2091781261,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -10700,14 +10804,6 @@ window.countryMacroData = {
       "weight": 1
     },
     {
-      "s": "AT",
-      "t": "JP",
-      "tradeUsd": 2050732881,
-      "year": 2025,
-      "direction": "export",
-      "weight": 1
-    },
-    {
       "s": "BR",
       "t": "CH",
       "tradeUsd": 2046939359,
@@ -10766,7 +10862,7 @@ window.countryMacroData = {
     {
       "s": "AT",
       "t": "SE",
-      "tradeUsd": 2015827555,
+      "tradeUsd": 2013930818,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -10782,7 +10878,7 @@ window.countryMacroData = {
     {
       "s": "AT",
       "t": "TR",
-      "tradeUsd": 2010330127,
+      "tradeUsd": 2008544855,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -10844,17 +10940,17 @@ window.countryMacroData = {
       "weight": 1
     },
     {
-      "s": "NL",
-      "t": "LT",
-      "tradeUsd": 1965077515,
+      "s": "AT",
+      "t": "MX",
+      "tradeUsd": 1965376664,
       "year": 2025,
       "direction": "export",
       "weight": 1
     },
     {
-      "s": "AT",
-      "t": "MX",
-      "tradeUsd": 1964508790,
+      "s": "NL",
+      "t": "LT",
+      "tradeUsd": 1965077515,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -10886,7 +10982,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "SK",
-      "tradeUsd": 1951669017,
+      "tradeUsd": 1951626593,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -10943,6 +11039,14 @@ window.countryMacroData = {
       "s": "PK",
       "t": "AE",
       "tradeUsd": 1922856044,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
+      "s": "AT",
+      "t": "JP",
+      "tradeUsd": 1918247268,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -11030,7 +11134,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "JO",
-      "tradeUsd": 1896688430,
+      "tradeUsd": 1896646543,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -11124,6 +11228,14 @@ window.countryMacroData = {
       "weight": 1
     },
     {
+      "s": "AT",
+      "t": "CA",
+      "tradeUsd": 1874022265,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
       "s": "PL",
       "t": "MX",
       "tradeUsd": 1870680962,
@@ -11135,14 +11247,6 @@ window.countryMacroData = {
       "s": "FR",
       "t": "CI",
       "tradeUsd": 1870421135,
-      "year": 2025,
-      "direction": "export",
-      "weight": 1
-    },
-    {
-      "s": "AT",
-      "t": "CA",
-      "tradeUsd": 1869863437,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -11190,7 +11294,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "HU",
-      "tradeUsd": 1847754289,
+      "tradeUsd": 1847453137,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -11238,7 +11342,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "PT",
-      "tradeUsd": 1832804374,
+      "tradeUsd": 1832552883,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -11710,7 +11814,7 @@ window.countryMacroData = {
     {
       "s": "AT",
       "t": "IN",
-      "tradeUsd": 1669085309,
+      "tradeUsd": 1675892627,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -11900,6 +12004,14 @@ window.countryMacroData = {
       "weight": 1
     },
     {
+      "s": "PE",
+      "t": "AU",
+      "tradeUsd": 1614859965,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
       "s": "MX",
       "t": "BE",
       "tradeUsd": 1611708279,
@@ -12036,6 +12148,14 @@ window.countryMacroData = {
       "weight": 1
     },
     {
+      "s": "PE",
+      "t": "BR",
+      "tradeUsd": 1587048992,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
       "s": "CL",
       "t": "PE",
       "tradeUsd": 1586534403,
@@ -12086,7 +12206,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "CA",
-      "tradeUsd": 1577664064,
+      "tradeUsd": 1577349611,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -12142,7 +12262,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "SE",
-      "tradeUsd": 1568060510,
+      "tradeUsd": 1567900965,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -12550,7 +12670,7 @@ window.countryMacroData = {
     {
       "s": "AT",
       "t": "RS",
-      "tradeUsd": 1459217922,
+      "tradeUsd": 1459331968,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -12622,7 +12742,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "DK",
-      "tradeUsd": 1435040327,
+      "tradeUsd": 1435033339,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -12710,7 +12830,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "IN",
-      "tradeUsd": 1413956414,
+      "tradeUsd": 1413816238,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -12740,14 +12860,6 @@ window.countryMacroData = {
       "weight": 1
     },
     {
-      "s": "AT",
-      "t": "BG",
-      "tradeUsd": 1408035101,
-      "year": 2025,
-      "direction": "export",
-      "weight": 1
-    },
-    {
       "s": "JP",
       "t": "SE",
       "tradeUsd": 1404398065,
@@ -12767,6 +12879,14 @@ window.countryMacroData = {
       "s": "GB",
       "t": "FI",
       "tradeUsd": 1402550303,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
+      "s": "AT",
+      "t": "BG",
+      "tradeUsd": 1402049376,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -12871,6 +12991,14 @@ window.countryMacroData = {
       "s": "GB",
       "t": "UA",
       "tradeUsd": 1377160928,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
+      "s": "PE",
+      "t": "DE",
+      "tradeUsd": 1377117501,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -13100,17 +13228,17 @@ window.countryMacroData = {
       "weight": 1
     },
     {
-      "s": "MY",
-      "t": "KH",
-      "tradeUsd": 1320660440,
+      "s": "TR",
+      "t": "MX",
+      "tradeUsd": 1320662191,
       "year": 2025,
       "direction": "export",
       "weight": 1
     },
     {
-      "s": "TR",
-      "t": "MX",
-      "tradeUsd": 1320493210,
+      "s": "MY",
+      "t": "KH",
+      "tradeUsd": 1320660440,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -13510,7 +13638,7 @@ window.countryMacroData = {
     {
       "s": "AT",
       "t": "KR",
-      "tradeUsd": 1245476476,
+      "tradeUsd": 1244499008,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -13526,7 +13654,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "TN",
-      "tradeUsd": 1242657381,
+      "tradeUsd": 1242539411,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -13564,14 +13692,6 @@ window.countryMacroData = {
       "weight": 1
     },
     {
-      "s": "AT",
-      "t": "BR",
-      "tradeUsd": 1235407044,
-      "year": 2025,
-      "direction": "export",
-      "weight": 1
-    },
-    {
       "s": "PL",
       "t": "AE",
       "tradeUsd": 1234826011,
@@ -13591,6 +13711,14 @@ window.countryMacroData = {
       "s": "PT",
       "t": "AO",
       "tradeUsd": 1234388649,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
+      "s": "AT",
+      "t": "BR",
+      "tradeUsd": 1234216542,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -13759,6 +13887,14 @@ window.countryMacroData = {
       "s": "FI",
       "t": "AU",
       "tradeUsd": 1205427393,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
+      "s": "PE",
+      "t": "EC",
+      "tradeUsd": 1204184466,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -13943,6 +14079,14 @@ window.countryMacroData = {
       "s": "MX",
       "t": "AR",
       "tradeUsd": 1174817385,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
+      "s": "PE",
+      "t": "IT",
+      "tradeUsd": 1174522778,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -14140,6 +14284,14 @@ window.countryMacroData = {
       "weight": 1
     },
     {
+      "s": "TR",
+      "t": "KR",
+      "tradeUsd": 1140254933,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
       "s": "NL",
       "t": "LV",
       "tradeUsd": 1139007982,
@@ -14167,14 +14319,6 @@ window.countryMacroData = {
       "s": "CI",
       "t": "CN",
       "tradeUsd": 1136021106,
-      "year": 2025,
-      "direction": "export",
-      "weight": 1
-    },
-    {
-      "s": "TR",
-      "t": "KR",
-      "tradeUsd": 1135426163,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -14220,6 +14364,14 @@ window.countryMacroData = {
       "weight": 1
     },
     {
+      "s": "PE",
+      "t": "CO",
+      "tradeUsd": 1128852529,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
       "s": "FR",
       "t": "HR",
       "tradeUsd": 1128361633,
@@ -14252,6 +14404,14 @@ window.countryMacroData = {
       "weight": 1
     },
     {
+      "s": "AT",
+      "t": "DK",
+      "tradeUsd": 1123568133,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
       "s": "EG",
       "t": "BR",
       "tradeUsd": 1123347638,
@@ -14271,14 +14431,6 @@ window.countryMacroData = {
       "s": "GB",
       "t": "IS",
       "tradeUsd": 1120832698,
-      "year": 2025,
-      "direction": "export",
-      "weight": 1
-    },
-    {
-      "s": "AT",
-      "t": "DK",
-      "tradeUsd": 1120511510,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -14572,6 +14724,14 @@ window.countryMacroData = {
       "weight": 1
     },
     {
+      "s": "CR",
+      "t": "BE",
+      "tradeUsd": 1083335606,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
       "s": "CZ",
       "t": "SG",
       "tradeUsd": 1082849766,
@@ -14615,14 +14775,6 @@ window.countryMacroData = {
       "s": "KZ",
       "t": "CH",
       "tradeUsd": 1078132909,
-      "year": 2025,
-      "direction": "export",
-      "weight": 1
-    },
-    {
-      "s": "TR",
-      "t": "IE",
-      "tradeUsd": 1078111456,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -14687,6 +14839,14 @@ window.countryMacroData = {
       "s": "NG",
       "t": "GB",
       "tradeUsd": 1068091591,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
+      "s": "TR",
+      "t": "IE",
+      "tradeUsd": 1068049489,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -14868,6 +15028,14 @@ window.countryMacroData = {
       "weight": 1
     },
     {
+      "s": "CR",
+      "t": "GT",
+      "tradeUsd": 1040664032,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
       "s": "LT",
       "t": "IT",
       "tradeUsd": 1040024105,
@@ -14911,6 +15079,14 @@ window.countryMacroData = {
       "s": "NZ",
       "t": "ID",
       "tradeUsd": 1037424451,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
+      "s": "PE",
+      "t": "MX",
+      "tradeUsd": 1035823428,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -14974,7 +15150,7 @@ window.countryMacroData = {
     {
       "s": "AT",
       "t": "RU",
-      "tradeUsd": 1027967029,
+      "tradeUsd": 1027029607,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -15158,15 +15334,7 @@ window.countryMacroData = {
     {
       "s": "AT",
       "t": "AU",
-      "tradeUsd": 997402360,
-      "year": 2025,
-      "direction": "export",
-      "weight": 1
-    },
-    {
-      "s": "AT",
-      "t": "MY",
-      "tradeUsd": 996818404,
+      "tradeUsd": 997779530,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -15191,6 +15359,14 @@ window.countryMacroData = {
       "s": "US",
       "t": "KE",
       "tradeUsd": 990826842,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
+      "s": "AT",
+      "t": "MY",
+      "tradeUsd": 990780489,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -15228,17 +15404,17 @@ window.countryMacroData = {
       "weight": 1
     },
     {
-      "s": "TR",
-      "t": "BR",
-      "tradeUsd": 985634425,
+      "s": "CN",
+      "t": "EE",
+      "tradeUsd": 985548327,
       "year": 2025,
       "direction": "export",
       "weight": 1
     },
     {
-      "s": "CN",
-      "t": "EE",
-      "tradeUsd": 985548327,
+      "s": "TR",
+      "t": "BR",
+      "tradeUsd": 985500017,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -15318,7 +15494,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "HK",
-      "tradeUsd": 976215645,
+      "tradeUsd": 976202119,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -15470,7 +15646,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "NO",
-      "tradeUsd": 957981687,
+      "tradeUsd": 957872877,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -15604,17 +15780,9 @@ window.countryMacroData = {
       "weight": 1
     },
     {
-      "s": "AT",
-      "t": "AE",
-      "tradeUsd": 943520205,
-      "year": 2025,
-      "direction": "export",
-      "weight": 1
-    },
-    {
       "s": "TR",
       "t": "AU",
-      "tradeUsd": 943034444,
+      "tradeUsd": 943058841,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -15623,6 +15791,14 @@ window.countryMacroData = {
       "s": "HU",
       "t": "IE",
       "tradeUsd": 942665519,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
+      "s": "AT",
+      "t": "AE",
+      "tradeUsd": 942404730,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -16068,17 +16244,17 @@ window.countryMacroData = {
       "weight": 1
     },
     {
-      "s": "AT",
-      "t": "GR",
-      "tradeUsd": 881209424,
+      "s": "CH",
+      "t": "EG",
+      "tradeUsd": 881176019,
       "year": 2025,
       "direction": "export",
       "weight": 1
     },
     {
-      "s": "CH",
-      "t": "EG",
-      "tradeUsd": 881176019,
+      "s": "AT",
+      "t": "GR",
+      "tradeUsd": 881147573,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -16158,7 +16334,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "PK",
-      "tradeUsd": 866486975,
+      "tradeUsd": 866452446,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -16166,7 +16342,7 @@ window.countryMacroData = {
     {
       "s": "AT",
       "t": "UA",
-      "tradeUsd": 865443520,
+      "tradeUsd": 865472219,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -16348,17 +16524,9 @@ window.countryMacroData = {
       "weight": 1
     },
     {
-      "s": "TR",
-      "t": "MT",
-      "tradeUsd": 841108009,
-      "year": 2025,
-      "direction": "export",
-      "weight": 1
-    },
-    {
       "s": "AT",
       "t": "ZA",
-      "tradeUsd": 840194204,
+      "tradeUsd": 838849622,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -16532,6 +16700,14 @@ window.countryMacroData = {
       "weight": 1
     },
     {
+      "s": "CR",
+      "t": "NI",
+      "tradeUsd": 818000193,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
       "s": "US",
       "t": "HR",
       "tradeUsd": 816767443,
@@ -16588,6 +16764,14 @@ window.countryMacroData = {
       "weight": 1
     },
     {
+      "s": "TR",
+      "t": "MT",
+      "tradeUsd": 813993241,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
       "s": "NL",
       "t": "DZ",
       "tradeUsd": 813909391,
@@ -16639,6 +16823,14 @@ window.countryMacroData = {
       "s": "CO",
       "t": "ES",
       "tradeUsd": 808682435,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
+      "s": "PE",
+      "t": "GB",
+      "tradeUsd": 807968598,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -16964,6 +17156,14 @@ window.countryMacroData = {
       "weight": 1
     },
     {
+      "s": "AT",
+      "t": "SA",
+      "tradeUsd": 764989878,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
       "s": "MY",
       "t": "NG",
       "tradeUsd": 764805557,
@@ -16983,14 +17183,6 @@ window.countryMacroData = {
       "s": "BR",
       "t": "DO",
       "tradeUsd": 762307491,
-      "year": 2025,
-      "direction": "export",
-      "weight": 1
-    },
-    {
-      "s": "AT",
-      "t": "SA",
-      "tradeUsd": 761634899,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -17412,14 +17604,6 @@ window.countryMacroData = {
       "weight": 1
     },
     {
-      "s": "AT",
-      "t": "FI",
-      "tradeUsd": 717226219,
-      "year": 2025,
-      "direction": "export",
-      "weight": 1
-    },
-    {
       "s": "CO",
       "t": "IT",
       "tradeUsd": 716790334,
@@ -17439,6 +17623,14 @@ window.countryMacroData = {
       "s": "MA",
       "t": "CI",
       "tradeUsd": 715944354,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
+      "s": "AT",
+      "t": "FI",
+      "tradeUsd": 715818465,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -17548,14 +17740,6 @@ window.countryMacroData = {
       "weight": 1
     },
     {
-      "s": "TR",
-      "t": "ZA",
-      "tradeUsd": 707734724,
-      "year": 2025,
-      "direction": "export",
-      "weight": 1
-    },
-    {
       "s": "LT",
       "t": "ES",
       "tradeUsd": 707558234,
@@ -17567,6 +17751,14 @@ window.countryMacroData = {
       "s": "LV",
       "t": "NL",
       "tradeUsd": 707484786,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
+      "s": "TR",
+      "t": "ZA",
+      "tradeUsd": 707020342,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -17612,14 +17804,6 @@ window.countryMacroData = {
       "weight": 1
     },
     {
-      "s": "TR",
-      "t": "JP",
-      "tradeUsd": 702414381,
-      "year": 2025,
-      "direction": "export",
-      "weight": 1
-    },
-    {
       "s": "SI",
       "t": "DK",
       "tradeUsd": 700893574,
@@ -17637,8 +17821,8 @@ window.countryMacroData = {
     },
     {
       "s": "TR",
-      "t": "HR",
-      "tradeUsd": 700244822,
+      "t": "JP",
+      "tradeUsd": 699815631,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -17671,6 +17855,14 @@ window.countryMacroData = {
       "s": "LU",
       "t": "IT",
       "tradeUsd": 694605319,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
+      "s": "TR",
+      "t": "HR",
+      "tradeUsd": 694268843,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -17764,6 +17956,14 @@ window.countryMacroData = {
       "weight": 1
     },
     {
+      "s": "CR",
+      "t": "HN",
+      "tradeUsd": 684828736,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
       "s": "AO",
       "t": "CI",
       "tradeUsd": 684779887,
@@ -17806,7 +18006,7 @@ window.countryMacroData = {
     {
       "s": "AT",
       "t": "IE",
-      "tradeUsd": 680799459,
+      "tradeUsd": 680471255,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -18044,6 +18244,14 @@ window.countryMacroData = {
       "weight": 1
     },
     {
+      "s": "PE",
+      "t": "BE",
+      "tradeUsd": 661593341,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
       "s": "SE",
       "t": "TH",
       "tradeUsd": 661464925,
@@ -18212,6 +18420,14 @@ window.countryMacroData = {
       "weight": 1
     },
     {
+      "s": "PE",
+      "t": "BO",
+      "tradeUsd": 642889635,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
       "s": "SG",
       "t": "PL",
       "tradeUsd": 642174305,
@@ -18350,7 +18566,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "MY",
-      "tradeUsd": 629190089,
+      "tradeUsd": 629182328,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -18444,6 +18660,14 @@ window.countryMacroData = {
       "weight": 1
     },
     {
+      "s": "AT",
+      "t": "PT",
+      "tradeUsd": 617135100,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
       "s": "BG",
       "t": "UA",
       "tradeUsd": 616979623,
@@ -18468,14 +18692,6 @@ window.countryMacroData = {
       "weight": 1
     },
     {
-      "s": "AT",
-      "t": "PT",
-      "tradeUsd": 615492474,
-      "year": 2025,
-      "direction": "export",
-      "weight": 1
-    },
-    {
       "s": "CL",
       "t": "TH",
       "tradeUsd": 615481584,
@@ -18495,6 +18711,14 @@ window.countryMacroData = {
       "s": "FR",
       "t": "LV",
       "tradeUsd": 613123765,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
+      "s": "CR",
+      "t": "PA",
+      "tradeUsd": 612877604,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -18724,17 +18948,17 @@ window.countryMacroData = {
       "weight": 1
     },
     {
-      "s": "AT",
-      "t": "IL",
-      "tradeUsd": 593946121,
+      "s": "PY",
+      "t": "US",
+      "tradeUsd": 593424244,
       "year": 2025,
       "direction": "export",
       "weight": 1
     },
     {
-      "s": "PY",
-      "t": "US",
-      "tradeUsd": 593424244,
+      "s": "AT",
+      "t": "IL",
+      "tradeUsd": 593368232,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -18828,14 +19052,6 @@ window.countryMacroData = {
       "weight": 1
     },
     {
-      "s": "TR",
-      "t": "NG",
-      "tradeUsd": 585476363,
-      "year": 2025,
-      "direction": "export",
-      "weight": 1
-    },
-    {
       "s": "IT",
       "t": "DO",
       "tradeUsd": 584997961,
@@ -18847,6 +19063,14 @@ window.countryMacroData = {
       "s": "ES",
       "t": "LU",
       "tradeUsd": 584451091,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
+      "s": "TR",
+      "t": "NG",
+      "tradeUsd": 584352520,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -18886,7 +19110,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "QA",
-      "tradeUsd": 580396054,
+      "tradeUsd": 580363517,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -18982,7 +19206,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "KW",
-      "tradeUsd": 573745775,
+      "tradeUsd": 573713034,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -19182,7 +19406,7 @@ window.countryMacroData = {
     {
       "s": "AT",
       "t": "NO",
-      "tradeUsd": 561202278,
+      "tradeUsd": 561154981,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -19196,17 +19420,17 @@ window.countryMacroData = {
       "weight": 1
     },
     {
-      "s": "RS",
-      "t": "NL",
-      "tradeUsd": 558020833,
+      "s": "AT",
+      "t": "LT",
+      "tradeUsd": 558135378,
       "year": 2025,
       "direction": "export",
       "weight": 1
     },
     {
-      "s": "AT",
-      "t": "LT",
-      "tradeUsd": 557597105,
+      "s": "RS",
+      "t": "NL",
+      "tradeUsd": 558020833,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -19374,7 +19598,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "LT",
-      "tradeUsd": 547293575,
+      "tradeUsd": 547207461,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -19524,6 +19748,14 @@ window.countryMacroData = {
       "weight": 1
     },
     {
+      "s": "CR",
+      "t": "SV",
+      "tradeUsd": 532835414,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
       "s": "RO",
       "t": "PT",
       "tradeUsd": 532356768,
@@ -19614,7 +19846,7 @@ window.countryMacroData = {
     {
       "s": "TR",
       "t": "FI",
-      "tradeUsd": 526181887,
+      "tradeUsd": 526716014,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -19727,6 +19959,14 @@ window.countryMacroData = {
       "s": "HK",
       "t": "ZA",
       "tradeUsd": 518450928,
+      "year": 2025,
+      "direction": "export",
+      "weight": 1
+    },
+    {
+      "s": "AT",
+      "t": "SG",
+      "tradeUsd": 516473297,
       "year": 2025,
       "direction": "export",
       "weight": 1
@@ -35636,7 +35876,7 @@ window.countryMacroData = {
         },
         {
           "iso2": "TR",
-          "value": 9618849127,
+          "value": 9614621348,
           "provenance": "observed"
         },
         {
@@ -38207,7 +38447,7 @@ window.countryMacroData = {
         },
         {
           "iso2": "TR",
-          "value": 1002407405
+          "value": 1002329173
         },
         {
           "iso2": "ZA",
@@ -38231,7 +38471,7 @@ window.countryMacroData = {
         },
         {
           "iso2": "AT",
-          "value": 628545622
+          "value": 628406582
         },
         {
           "iso2": "BE",
@@ -38276,6 +38516,10 @@ window.countryMacroData = {
         {
           "iso2": "EE",
           "value": 196296613
+        },
+        {
+          "iso2": "PE",
+          "value": 182288992
         },
         {
           "iso2": "PT",
@@ -38368,6 +38612,10 @@ window.countryMacroData = {
         {
           "iso2": "HK",
           "value": 12132061
+        },
+        {
+          "iso2": "CR",
+          "value": 8794664
         },
         {
           "iso2": "NZ",
@@ -38545,7 +38793,7 @@ window.countryMacroData = {
         },
         {
           "iso2": "TR",
-          "value": 15253783250
+          "value": 15250686523
         },
         {
           "iso2": "GR",
@@ -38609,7 +38857,7 @@ window.countryMacroData = {
         },
         {
           "iso2": "AT",
-          "value": 5118125030
+          "value": 5120024374
         },
         {
           "iso2": "EG",
@@ -38626,6 +38874,10 @@ window.countryMacroData = {
         {
           "iso2": "IL",
           "value": 3928099000
+        },
+        {
+          "iso2": "PE",
+          "value": 3846399949
         },
         {
           "iso2": "CI",
@@ -38756,6 +39008,10 @@ window.countryMacroData = {
           "value": 12376134
         },
         {
+          "iso2": "CR",
+          "value": 5052127
+        },
+        {
           "iso2": "KH",
           "value": 53747
         }
@@ -38859,7 +39115,7 @@ window.countryMacroData = {
         },
         {
           "iso2": "AT",
-          "value": 1900082194
+          "value": 1768392708
         },
         {
           "iso2": "BR",
@@ -38903,7 +39159,7 @@ window.countryMacroData = {
         },
         {
           "iso2": "TR",
-          "value": 859731953
+          "value": 859275279
         },
         {
           "iso2": "OM",
@@ -38998,6 +39254,10 @@ window.countryMacroData = {
           "value": 42270539
         },
         {
+          "iso2": "PE",
+          "value": 37283151
+        },
+        {
           "iso2": "CY",
           "value": 32589804
         },
@@ -39024,6 +39284,10 @@ window.countryMacroData = {
         {
           "iso2": "KE",
           "value": 8598979
+        },
+        {
+          "iso2": "CR",
+          "value": 6764409
         },
         {
           "iso2": "BO",
@@ -39137,7 +39401,7 @@ window.countryMacroData = {
         },
         {
           "iso2": "AT",
-          "value": 19092176240
+          "value": 19076222544
         },
         {
           "iso2": "SE",
@@ -39193,7 +39457,7 @@ window.countryMacroData = {
         },
         {
           "iso2": "TR",
-          "value": 2481466814
+          "value": 2481417455
         },
         {
           "iso2": "RO",
@@ -39272,6 +39536,10 @@ window.countryMacroData = {
           "value": 560049809
         },
         {
+          "iso2": "CR",
+          "value": 554594051
+        },
+        {
           "iso2": "DO",
           "value": 549547715
         },
@@ -39334,6 +39602,10 @@ window.countryMacroData = {
         {
           "iso2": "IS",
           "value": 131785288
+        },
+        {
+          "iso2": "PE",
+          "value": 108075731
         },
         {
           "iso2": "PY",
@@ -39419,7 +39691,7 @@ window.countryMacroData = {
         },
         {
           "iso2": "TR",
-          "value": 9618849127
+          "value": 9614621348
         },
         {
           "iso2": "PL",
@@ -39523,11 +39795,15 @@ window.countryMacroData = {
         },
         {
           "iso2": "AT",
-          "value": 1259677554
+          "value": 1254946188
         },
         {
           "iso2": "EG",
           "value": 1157382355
+        },
+        {
+          "iso2": "PE",
+          "value": 1152478162
         },
         {
           "iso2": "BE",
@@ -39666,6 +39942,10 @@ window.countryMacroData = {
           "value": 46589450
         },
         {
+          "iso2": "CR",
+          "value": 26622991
+        },
+        {
           "iso2": "TZ",
           "value": 25676458
         },
@@ -39769,7 +40049,7 @@ window.countryMacroData = {
         },
         {
           "iso2": "TR",
-          "value": 10738053592
+          "value": 10729920341
         },
         {
           "iso2": "IN",
@@ -39777,7 +40057,7 @@ window.countryMacroData = {
         },
         {
           "iso2": "AT",
-          "value": 8865614304
+          "value": 8874475565
         },
         {
           "iso2": "ES",
@@ -39952,6 +40232,10 @@ window.countryMacroData = {
           "value": 270129636
         },
         {
+          "iso2": "CR",
+          "value": 259168783
+        },
+        {
           "iso2": "SV",
           "value": 212327544
         },
@@ -39962,6 +40246,10 @@ window.countryMacroData = {
         {
           "iso2": "IS",
           "value": 174756518
+        },
+        {
+          "iso2": "PE",
+          "value": 172339673
         },
         {
           "iso2": "UG",
@@ -40127,7 +40415,7 @@ window.countryMacroData = {
         },
         {
           "iso2": "AT",
-          "value": 20257978747
+          "value": 20190888394
         },
         {
           "iso2": "SE",
@@ -40151,7 +40439,7 @@ window.countryMacroData = {
         },
         {
           "iso2": "TR",
-          "value": 17754548758
+          "value": 17752823289
         },
         {
           "iso2": "CA",
@@ -40270,6 +40558,10 @@ window.countryMacroData = {
           "value": 963196399
         },
         {
+          "iso2": "CR",
+          "value": 953776864
+        },
+        {
           "iso2": "NI",
           "value": 893690423
         },
@@ -40312,6 +40604,10 @@ window.countryMacroData = {
         {
           "iso2": "CY",
           "value": 152810569
+        },
+        {
+          "iso2": "PE",
+          "value": 136604516
         },
         {
           "iso2": "CI",
@@ -40429,7 +40725,7 @@ window.countryMacroData = {
         },
         {
           "iso2": "TR",
-          "value": 36727817462
+          "value": 36725858839
         },
         {
           "iso2": "TH",
@@ -40453,7 +40749,7 @@ window.countryMacroData = {
         },
         {
           "iso2": "AT",
-          "value": 19925552235
+          "value": 19900308782
         },
         {
           "iso2": "RO",
@@ -40616,6 +40912,10 @@ window.countryMacroData = {
           "value": 97454583
         },
         {
+          "iso2": "PE",
+          "value": 93333809
+        },
+        {
           "iso2": "PK",
           "value": 89456462
         },
@@ -40670,6 +40970,10 @@ window.countryMacroData = {
         {
           "iso2": "PY",
           "value": 9135843
+        },
+        {
+          "iso2": "CR",
+          "value": 7599591
         },
         {
           "iso2": "EC",
