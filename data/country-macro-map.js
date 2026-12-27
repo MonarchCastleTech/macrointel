@@ -1,19 +1,19 @@
 /**
  * MacroIntel verified dataset release
- * Built: 2026-12-20T09:23:05.523Z
+ * Built: 2026-12-27T10:17:19.620Z
  * Sources: World Bank Indicators API + UN Comtrade public preview
  */
 
 window.countryMacroData = {
   "meta": {
-    "generatedAt": "2026-12-20T09:23:05.523Z",
+    "generatedAt": "2026-12-27T10:17:19.620Z",
     "sources": {
       "gdp": "World Bank Indicators API · NY.GDP.MKTP.CD",
       "tradeTotals": "World Bank Indicators API · NE.EXP.GNFS.CD / NE.IMP.GNFS.CD",
       "bilateralLinks": "UN Comtrade public preview · HS TOTAL annual exports",
       "sectors": "UN Comtrade public preview · selected HS chapter annual exports"
     },
-    "snapshotDate": "2026-12-20",
+    "snapshotDate": "2026-12-27",
     "linkYears": [
       2025,
       2024
@@ -31,12 +31,12 @@ window.countryMacroData = {
     },
     "families": {
       "gdp": {
-        "retrievedAt": "2026-12-20T09:23:03.546Z",
+        "retrievedAt": "2026-12-27T10:17:17.691Z",
         "observedYears": "2025",
         "countries": 101
       },
       "tradeTotals": {
-        "retrievedAt": "2026-12-20T09:23:03.546Z",
+        "retrievedAt": "2026-12-27T10:17:17.691Z",
         "observedYears": "2022–2025 exports · 2022–2025 imports",
         "countries": 97
       },
